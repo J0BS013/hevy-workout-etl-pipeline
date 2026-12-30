@@ -134,7 +134,7 @@ hevy-workout-etl-pipeline/
 ## Requirements
 
 - Python 3.10+
-- Hevy API Key — get yours at [hevyapp.com](https://www.hevyapp.com/)
+- Hevy Pro API key. See [Hevy Developer authentication](https://developers.hevy.com/authentication) for setup.
 
 ---
 
