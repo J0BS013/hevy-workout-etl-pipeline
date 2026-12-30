@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/J0BS013/hevy-workout-etl-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/J0BS013/hevy-workout-etl-pipeline/actions/workflows/ci.yml)
 
-**[Open the live demo →](https://hevy-workout-dashboard-j0bs013.streamlit.app/)**<br>
+**[Open the live demo →](https://hevy-workout-dashboard-j0bs013.streamlit.app/)** · [Read the case study →](https://j0bs013.github.io/joabe-santos-portfolio/work/hevy-workout-etl-pipeline/)<br>
 *If Streamlit is asleep, click “Yes, get this app back up!” and wait for the demo to load.*
 
 ![Hevy workout analytics dashboard](docs/assets/hevy-dashboard.png)
